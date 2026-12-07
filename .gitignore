@@ -1,0 +1,12 @@
+# Build output - jangan commit, hasilkan dengan scripts/build.ps1
+source/bin/
+source/obj/
+
+# File log hasil eksekusi lokal
+*.log
+winmine.log
+miner.log
+
+# Artefak sistem
+Thumbs.db
+.DS_Store
